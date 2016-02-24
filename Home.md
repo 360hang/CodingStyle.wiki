@@ -4,3 +4,4 @@
 * [Objective-C](ObjectiveC)
 * Swift
 * [PHP](PHP)
+* [通用词汇表](#通用词汇表)
