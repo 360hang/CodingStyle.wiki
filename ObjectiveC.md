@@ -20,3 +20,5 @@
   2.尽量使用有助于提高开发效率技术
 * 资源文件规范
   1.所有资源都放在Asset文件夹中
+1. This is the last line
+1. I want to know who is yr favourite 
