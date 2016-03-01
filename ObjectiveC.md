@@ -7,14 +7,6 @@
     </code></pre> 
   2.类名：大写字母开头，能代表这个类，使用英文单词，词组  
   3.变量名:小写字母开头，尽量使用英文单词，词组， 
-       <pre>
-            <table>
-                 <tr>
-                      <td>Not clear</td>
-                      <td>Good</td>
-                 </tr>
-            </table>
-       </pre> 
   4.方法名：以小写字母开头，尽量使用英文句子    
   5.属性：@property (nonatomic, strong) UIImageView *topImageView;  
 * 内容规范  
