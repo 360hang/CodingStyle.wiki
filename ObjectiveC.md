@@ -2,11 +2,8 @@
 * 命名规范  
   1.文件名：大写字母开头，能代表功能模块，使用英文单词，词组（可以有+号，不要用_）
     <pre><code>
-    UIButton *backNavBtn=[UIButton buttonWithType:UIButtonTypeCustom];
-    backNavBtn.frame=CGRectMake(10, 21, 40,40);
-    [backNavBtn addTarget:self action:@selector(backBtnClick) forControlEvents:UIControlEventTouchUpInside];
-    [backNavBtn setImage:[UIImage imageNamed:@"detailback"] forState:UIControlStateNormal];
-    [statusBarView addSubview:backNavBtn];
+    confirmOrderVC.h                   Bad
+    DetailContentViewController.h      Good
     </code></pre> 
   2.类名：大写字母开头，能代表这个类，使用英文单词，词组  
   3.变量名:小写字母开头，尽量使用英文单词，词组，  
