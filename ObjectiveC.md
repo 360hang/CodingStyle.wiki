@@ -5,7 +5,7 @@
     backNavBtn.frame=CGRectMake(10, 21, 40,40);
     [backNavBtn addTarget:self action:@selector(backBtnClick) forControlEvents:UIControlEventTouchUpInside];
     [backNavBtn setImage:[UIImage imageNamed:@"detailback"] forState:UIControlStateNormal];
-    [statusBarView addSubview:backNavBtn];<pre>  
+    [statusBarView addSubview:backNavBtn]; 
   2.类名：大写字母开头，能代表这个类，使用英文单词，词组  
   3.变量名:小写字母开头，尽量使用英文单词，词组，  
   4.方法名：以小写字母开头，尽量使用英文句子    
