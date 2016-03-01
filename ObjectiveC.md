@@ -2,8 +2,8 @@
 * 命名规范  
   1.文件名：大写字母开头，能代表功能模块，使用英文单词，词组（可以有+号，不要用_）
     <pre><code>
-    confirmOrderVC.h                   Bad
-    DetailContentViewController.h      Good
+           Not clear                                    Good
+       confirmOrderVC.h                     DetailContentViewController.h     
     </code></pre> 
   2.类名：大写字母开头，能代表这个类，使用英文单词，词组  
   3.变量名:小写字母开头，尽量使用英文单词，词组，  
