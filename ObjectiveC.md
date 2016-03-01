@@ -1,7 +1,7 @@
 ### Object-C代码规范
 * 命名规范  
   1.文件名：大写字母开头，能代表功能模块，使用英文单词，词组（可以有+号，不要用_）
-    <pre><code><p>示例</p>
+    <pre><code>示例
            Not clear                                    Good
        confirmOrderVC.h                      StoreDeailViewController.h     
     </code></pre> 
