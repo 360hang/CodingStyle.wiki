@@ -1,6 +1,6 @@
 ### Object-C代码规范
 ================
-*   [概述](#overview)
+*   [GaiShu](#overview)
     *   [宗旨](#philosophy)
 *   [区块元素](#block)
     *   [段落和换行](#p)
