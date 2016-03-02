@@ -22,6 +22,7 @@
 
 * * *
 
+##概述
 <h2 id="#概述">GaiShu</h2>
 
 <h3 id="philosophy">宗旨</h3>
