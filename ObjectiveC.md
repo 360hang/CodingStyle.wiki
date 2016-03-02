@@ -1,6 +1,6 @@
 ### Object-C代码规范
 ================
-*   [GaiShu](#overview)
+*   [概述](#概述)
     *   [宗旨](#philosophy)
 *   [区块元素](#block)
     *   [段落和换行](#p)
@@ -22,7 +22,7 @@
 
 * * *
 
-<h2 id="overview">GaiShu</h2>
+<h2 id="#概述">GaiShu</h2>
 
 <h3 id="philosophy">宗旨</h3>
 
