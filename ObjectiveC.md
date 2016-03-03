@@ -51,3 +51,7 @@
 </code></pre>
 
 <h3>命名空间</h3>
+  * 类名，protocol，C函数，常量，结构体和枚举应带有命名空间前缀
+  * 类方法不要带前缀，结构体字段也不要带前缀  
+例：
+<pre><code>AFURLSessionManager</code></pre>
