@@ -151,3 +151,9 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
 </table>
 
 <h3>常量命名</h3>
+  * 对于常量的命名最好在前面加上字母k作为标记
+  * 定义作为NSDictionary或者Notification等的Key值字符串时加上const关键字, 以防止被修改
+  * 若常量作用域超出编译单元(实现文件), 需要在类外可见时, 使用extern关键字, 并加上该类名作为前缀. 
+<pre><code>static NSTimeInterval kAnimationDuration = 0.3;</code>
+<code>NSString *const UIApplicationDidEnterBackgroundNotification</code>
+<code>extern NSString *const PGThumbnailSize</code></pre>
