@@ -42,8 +42,9 @@
   * 仿照Cocoa命名风格，使用长命名风格，遵循驼峰命名法
   * 文件名，类名以大写字母开头，变量名以小写字母或_开头  
 例：
-<pre><code>NSString *1str;
-  NSString *Name;
-  NSString *fileName;
-  ShopDetailViewController;
+<pre><code>NSString *1str;  错误
+  NSString *Name;    错误
+  shopviewcontroller;  错误
+  NSString *fileName;  正确
+  ShopDetailViewController;  正确
 </code></pre>
