@@ -4,7 +4,7 @@
     *   [宗旨](#宗旨)
 *   [命名](#命名)
     *   [基本原则](#基本原则)
-    *   [标题](#header)
+    *   [命名空间](#命名空间)
     *   [区块引用](#blockquote)
     *   [列表](#list)
     *   [代码区块](#precode)
@@ -49,3 +49,5 @@
   NSString *fileName;  正确
   ShopDetailViewController;  正确
 </code></pre>
+
+<h3>命名空间</h3>
