@@ -137,3 +137,14 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
 <pre><code>float wImage  hImage  //OK</code></pre>
 <pre><code>Bool bool_flag  //糟糕</code>
 <code>float float_imageWidth  //糟糕</code></pre>
+
+推荐前缀：
+<table>
+  <tr><td>前缀</td><td>含义</td></tr>
+  <tr><td>x</td><td>坐标x</td></tr>
+  <tr><td>y</td><td>坐标y</td></tr>
+  <tr><td>w</td><td>宽度</td></tr>
+  <tr><td>h</td><td>高度</td></tr>
+  <tr>vc<td></td><td>视图控制器</td></tr>
+  <tr>v<td></td><td>视图</td></tr>
+</table>
