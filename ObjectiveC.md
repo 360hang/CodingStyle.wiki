@@ -101,7 +101,7 @@ ShopDetailView
       }
 }<code></pre>
 
-以下为Apple官方文档例子：
-<tabel>
+  * 以下为Apple官方文档例子：
+<pre><tabel>
   <tr><td>Code</td><td>Commentary</td></tr>
-</tabel>
+</tabel></pre>
