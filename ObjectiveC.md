@@ -9,6 +9,7 @@
     *   [方法名](#方法名)
     *   [协议名](#协议名)
     *   [通知命名](#通知命名)
+    *   [临时变量](#临时变量)
 *   [区段元素](#span)
     *   [链接](#link)
     *   [强调](#em)
@@ -127,3 +128,13 @@ NSString * const AFNetworkingTaskDidCompleteNotification = @"com.alamofire.netwo
 NSString * const AFNetworkingTaskDidSuspendNotification = @"com.alamofire.networking.task.suspend";
 NSString * const AFURLSessionDidInvalidateNotification = @"com.alamofire.networking.session.invalidate";
 NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.alamofire.networking.session.download.file-manager-error";</code></pre>
+
+<h3>临时变量</h3>
+  * 临时变量可以很短，但不能是缩写
+  * 临时变量可是加前缀，但不能以数据类型做前缀
+<pre><code>UIButton *btn  //糟糕</code>
+<code>NSArray *arr1  //糟糕</code></pre>
+<pre><code></code></pre>
+<pre><code>float wImage  hImage  //OK</code></pre>
+<pre><code>Bool bool_flag  //糟糕</code>
+<code>float float_imageWidth</code></pre>
