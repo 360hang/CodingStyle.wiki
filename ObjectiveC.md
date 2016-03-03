@@ -101,4 +101,4 @@ ShopDetailView
   <tr><td>remove:</td><td>Not clear; what is being removed?</td></tr>
 </table>
   示例
-<pre><code>- (id)getDelegate  //AVOID</code></pre> 
+<pre><code>- (id)getDelegate  //AVOID</code><code>- (id)getDelegate  //AVOID</code></pre> 
