@@ -104,4 +104,8 @@ ShopDetailView
   * 以下为Apple官方文档例子：
 <table>
   <tr><td>Code</td><td>Commentary</td></tr>
+  <tr><td>insertObject:atIndex:</td><td>Good.</td></tr>
+  <tr><td>Code</td><td>Commentary</td></tr>
+  <tr><td>Code</td><td>Commentary</td></tr>
+  <tr><td>Code</td><td>Commentary</td></tr>
 </table>
