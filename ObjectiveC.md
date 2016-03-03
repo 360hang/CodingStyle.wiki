@@ -105,7 +105,8 @@ ShopDetailView
 <table>
   <tr><td>Code</td><td>Commentary</td></tr>
   <tr><td>insertObject:atIndex:</td><td>Good.</td></tr>
-  <tr><td>Code</td><td>Commentary</td></tr>
-  <tr><td>Code</td><td>Commentary</td></tr>
-  <tr><td>Code</td><td>Commentary</td></tr>
+  <tr><td>insert:at:</td><td>Not clear; what is being inserted? what does “at” signify?</td></tr>
+  <tr><td>removeObjectAtIndex:</td><td>Good.</td></tr>
+  <tr><td>removeObject:</td><td>Good, because it removes object referred to in argument.</td></tr>
+  <tr><td>remove:</td><td>Not clear; what is being removed?</td></tr>
 </table>
