@@ -45,6 +45,7 @@
 <pre><code>NSString *1str;  错误
   NSString *Name;    错误
   shopviewcontroller;  错误
+
   NSString *fileName;  正确
   ShopDetailViewController;  正确
 </code></pre>
