@@ -79,7 +79,7 @@ ShopListViewController
 ShopListTableViewController
 ShopListCollectionViewController
 
-//是试图控制器都要以controller结尾
+//试图控制器都要以controller结尾
 //不推荐
 ShopListView
 ShopDetailView
