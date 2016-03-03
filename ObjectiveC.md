@@ -100,7 +100,7 @@ ShopDetailView
   <tr><td>removeObject:</td><td>Good, because it removes object referred to in argument.</td></tr>
   <tr><td>remove:</td><td>Not clear; what is being removed?</td></tr>
 </table>
-  *示例
+  示例
 <pre><code>- (id)getDelegate;  // AVOID
 - (id)delegate;    // GOOD
 
