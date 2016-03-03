@@ -7,7 +7,7 @@
     *   [命名空间](#命名空间)
     *   [控制器命名](#控制器命名)
     *   [方法名](#方法名)
-    *   [代码区块](#precode)
+    *   [协议名](#协议名)
     *   [分隔线](#hr)
 *   [区段元素](#span)
     *   [链接](#link)
@@ -105,3 +105,5 @@ ShopDetailView
 <code>- (id)delegate  //GOOD</code></pre>
 <pre><code>- (void)doLogin;  //AVOID</code>
 <code>- (void)login;  //GOOD</code></pre> 
+
+<h3>协议名</h3>
