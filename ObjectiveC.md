@@ -55,9 +55,7 @@
   * 类方法不要带前缀，结构体字段也不要带前缀  
 例：
 <pre><code>AFURLSessionManager
-
 @protocol AFURLResponseSerialization &lt;NSObject, NSSecureCoding, NSCopying>
-
 typedef NS_ENUM(NSInteger, AFNetworkReachabilityStatus) {
       AFNetworkReachabilityStatusUnknown          = -1,
       AFNetworkReachabilityStatusNotReachable     = 0,
