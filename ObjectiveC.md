@@ -90,15 +90,13 @@ ShopDetailView
   * 以小写字母开头，然后混合使用大小写字母，参数名以小写字母开头
   * 每两个方法之间要空一行  
   标准模板：
-<pre><code>
-- (void)taskDidResume:(NSNotification *)notification {
-    NSURLSessionTask *task = notification.object;
-    if ([task respondsToSelector:@selector(taskDescription)]) {
-        if ([task.taskDescription isEqualToString:self.taskDescriptionForSessionTasks]) {
-            dispatch_async(dispatch_get_main_queue(), ^{
-                [[NSNotificationCenter defaultCenter] postNotificationName:AFNetworkingTaskDidResumeNotification object:task];
-            });
-        }
-    }
-}
-<code></pre>
+<pre><code>- (void)taskDidResume:(NSNotification *)notification {
+      NSURLSessionTask *task = notification.object;
+      if ([task respondsToSelector:@selector(taskDescription)]) {
+          if ([task.taskDescription isEqualToString:self.taskDescriptionForSessionTasks]) {
+              dispatch_async(dispatch_get_main_queue(), ^{
+                  [[NSNotificationCenter defaultCenter] postNotificationName:AFNetworkingTaskDidResumeNotification   object:task];
+              });
+          }
+      }
+}<code></pre>
