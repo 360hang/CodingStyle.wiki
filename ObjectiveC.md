@@ -88,9 +88,10 @@ ShopDetailView
 <h3>方法名</h3>
   * 以get set开头方法名有特殊含义，不要随便定义
   * 以小写字母开头，然后混合使用大小写字母，参数名以小写字母开头
-  * 两个方法之间要空一行
+  * 每两个方法之间要空一行  
   标准模板：
-<pre><code>- (void)taskDidResume:(NSNotification *)notification {
+<pre><code>
+- (void)taskDidResume:(NSNotification *)notification {
     NSURLSessionTask *task = notification.object;
     if ([task respondsToSelector:@selector(taskDescription)]) {
         if ([task.taskDescription isEqualToString:self.taskDescriptionForSessionTasks]) {
@@ -99,4 +100,5 @@ ShopDetailView
             });
         }
     }
-}<code></pre>
+}
+<code></pre>
