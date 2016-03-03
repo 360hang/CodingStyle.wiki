@@ -10,6 +10,7 @@
     *   [协议名](#协议名)
     *   [通知命名](#通知命名)
     *   [临时变量](#临时变量)
+    *   [常量命名](#常量命名)
 *   [区段元素](#span)
     *   [链接](#link)
     *   [强调](#em)
@@ -148,3 +149,5 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
   <tr><td>vc</td><td>视图控制器</td></tr>
   <tr><td>v</td><td>视图</td></tr>
 </table>
+
+<h3>常量命名</h3>
