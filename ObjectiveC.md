@@ -41,3 +41,9 @@
   * 数字字母下划线组成，不能以数字开头
   * 仿照Cocoa命名风格，使用长命名风格，遵循驼峰命名法
   * 文件名，类名以大写字母开头，变量名以小写字母或_开头
+<code>
+  NSString *1str;
+  NSString *Name;
+  NSString *fileName;
+  ShopDetailViewController;
+</code>
