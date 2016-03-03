@@ -56,4 +56,10 @@
 例：
 <pre><code>AFURLSessionManager
 @protocol AFURLResponseSerialization &lt;NSObject, NSSecureCoding, NSCopying>
+typedef NS_ENUM(NSInteger, AFNetworkReachabilityStatus) {
+    AFNetworkReachabilityStatusUnknown          = -1,
+    AFNetworkReachabilityStatusNotReachable     = 0,
+    AFNetworkReachabilityStatusReachableViaWWAN = 1,
+    AFNetworkReachabilityStatusReachableViaWiFi = 2,
+};
 </code></pre>
