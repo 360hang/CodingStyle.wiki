@@ -70,6 +70,7 @@ typedef NS_ENUM(NSInteger, AFNetworkReachabilityStatus) {
 ShopViewController
 ShopDetailViewController
 ShopListViewController
+
 //对于数据列表统一使用ListViewController结尾，不要带table view 或者 collection view
 //ok
 ShopListViewController
