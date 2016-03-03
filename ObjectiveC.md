@@ -119,3 +119,10 @@ UIKIT_EXTERN NSString *const UIApplicationWillResignActiveNotification;
 UIKIT_EXTERN NSString *const UIApplicationDidReceiveMemoryWarningNotification;
 UIKIT_EXTERN NSString *const UIApplicationWillTerminateNotification;
 UIKIT_EXTERN NSString *const UIApplicationSignificantTimeChangeNotification;</code></pre>
+
+AFNetworking示例：
+<pre><code>NSString * const AFNetworkingTaskDidResumeNotification = @"com.alamofire.networking.task.resume";
+NSString * const AFNetworkingTaskDidCompleteNotification = @"com.alamofire.networking.task.complete";
+NSString * const AFNetworkingTaskDidSuspendNotification = @"com.alamofire.networking.task.suspend";
+NSString * const AFURLSessionDidInvalidateNotification = @"com.alamofire.networking.session.invalidate";
+NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.alamofire.networking.session.download.file-manager-error";</code></pre>
