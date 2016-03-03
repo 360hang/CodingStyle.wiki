@@ -107,3 +107,4 @@ ShopDetailView
 <code>- (void)login;  //GOOD</code></pre> 
 
 <h3>协议名</h3>
+协议名要于类名做区分，通常协议名以delegate dataSource结尾，也可以用ing结尾，例如NSCoding NSCopying
