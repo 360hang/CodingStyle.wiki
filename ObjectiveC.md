@@ -5,7 +5,7 @@
 *   [命名](#命名)
     *   [基本原则](#基本原则)
     *   [命名空间](#命名空间)
-    *   [区块引用](#blockquote)
+    *   [控制器命名](#控制器命名)
     *   [列表](#list)
     *   [代码区块](#precode)
     *   [分隔线](#hr)
@@ -62,4 +62,24 @@ typedef NS_ENUM(NSInteger, AFNetworkReachabilityStatus) {
       AFNetworkReachabilityStatusReachableViaWWAN = 1,
       AFNetworkReachabilityStatusReachableViaWiFi = 2,
 };
+</code></pre>
+
+<h3>控制器命名</h3>
+以 shop shopDetail shopList为例
+<pre><code>//OK
+ShopViewController
+ShopDetailViewController
+ShopListViewController
+//对于数据列表统一使用ListViewController结尾，不要带table view 或者 collection view
+//ok
+ShopListViewController
+
+//不推荐
+ShopListTableViewController
+ShopListCollectionViewController
+
+//是试图控制器都要以controller结尾
+//不推荐
+ShopListView
+ShopDetailView
 </code></pre>
