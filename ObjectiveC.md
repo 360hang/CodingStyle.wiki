@@ -134,7 +134,6 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
   * 临时变量可是加前缀，但不能以数据类型做前缀
 <pre><code>UIButton *btn  //糟糕</code>
 <code>NSArray *arr1  //糟糕</code></pre>
-<pre><code></code></pre>
 <pre><code>float wImage  hImage  //OK</code></pre>
 <pre><code>Bool bool_flag  //糟糕</code>
-<code>float float_imageWidth</code></pre>
+<code>float float_imageWidth  //糟糕</code></pre>
