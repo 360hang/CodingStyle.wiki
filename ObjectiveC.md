@@ -11,16 +11,15 @@
     *   [通知命名](#通知命名)
     *   [临时变量](#临时变量)
     *   [常量命名](#常量命名)
+*   [内容区块化](#内容区块化)
+    *   [区块化](#区块化)
 *   [代码格式化](#代码格式化)
-    *   [链接](#link)
-    *   [强调](#em)
-    *   [代码](#code)
-    *   [图片](#img)
-*   [其它](#misc)
+    *   [花括号](#花括号)
+    *   [空格](#空格)
+*   [其它](#其他)
     *   [反斜杠](#backslash)
     *   [自动链接](#autolink)
-*   [感谢](#acknowledgement)
-*	[Markdown 免费编辑器](#editor)
+*   [参考](#参考)
 
 * * *
 
@@ -158,4 +157,17 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
 <code>NSString *const UIApplicationDidEnterBackgroundNotification</code>
 <code>extern NSString *const PGThumbnailSize</code></pre>
 
+##内容区块化
+
+<h3>区块化</h3>
 ##代码格式化
+
+<h3>花括号</h3>
+
+<h3>空格</h3>
+
+##其他
+
+##参考
+  * [Apple's Cocoa Coding Guidelines](https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.html)
+  * [Google Objective-C Style Guide](http://google.github.io/styleguide/objcguide.xml)
