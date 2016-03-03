@@ -103,6 +103,5 @@ ShopDetailView
   示例
 <pre><code>- (id)getDelegate  //AVOID</code>
 <code>- (id)delegate  //GOOD</code>
-
 <code>- (void)doLogin;  //AVOID</code>
 <code>- (void)login;  //GOOD</code></pre> 
