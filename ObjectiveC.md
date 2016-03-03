@@ -11,7 +11,7 @@
     *   [通知命名](#通知命名)
     *   [临时变量](#临时变量)
     *   [常量命名](#常量命名)
-*   [区段元素](#span)
+*   [代码格式化](#代码格式化)
     *   [链接](#link)
     *   [强调](#em)
     *   [代码](#code)
@@ -157,3 +157,5 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
 <pre><code>static NSTimeInterval kAnimationDuration = 0.3;</code>
 <code>NSString *const UIApplicationDidEnterBackgroundNotification</code>
 <code>extern NSString *const PGThumbnailSize</code></pre>
+
+##代码格式化
