@@ -145,6 +145,6 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
   <tr><td>y</td><td>坐标y</td></tr>
   <tr><td>w</td><td>宽度</td></tr>
   <tr><td>h</td><td>高度</td></tr>
-  <tr>vc<td></td><td>视图控制器</td></tr>
-  <tr>v<td></td><td>视图</td></tr>
+  <tr><td>vc</td><td>视图控制器</td></tr>
+  <tr><td>v</td><td>视图</td></tr>
 </table>
