@@ -110,7 +110,7 @@ ShopDetailView
 协议名要于类名做区分，通常协议名以delegate dataSource结尾，也可以用ing结尾，例如NSCoding, NSCopying
 
 <h3>通知命名</h3>
-基本命名格式：通知相关类名 + do | will + UniquePartOfName + Notification 
+基本命名格式：通知相关类名 + do | will + UniquePartOfName + Notification   
 官方示例：
 <pre><code>UIKIT_EXTERN NSString *const UIApplicationDidEnterBackgroundNotification       NS_AVAILABLE_IOS(4_0);
 UIKIT_EXTERN NSString *const UIApplicationWillEnterForegroundNotification      NS_AVAILABLE_IOS(4_0);
