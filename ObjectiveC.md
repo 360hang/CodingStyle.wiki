@@ -8,7 +8,7 @@
     *   [控制器命名](#控制器命名)
     *   [方法名](#方法名)
     *   [协议名](#协议名)
-    *   [分隔线](#hr)
+    *   [通知命名](#通知命名)
 *   [区段元素](#span)
     *   [链接](#link)
     *   [强调](#em)
@@ -107,4 +107,7 @@ ShopDetailView
 <code>- (void)login;  //GOOD</code></pre> 
 
 <h3>协议名</h3>
-协议名要于类名做区分，通常协议名以delegate dataSource结尾，也可以用ing结尾，例如NSCoding NSCopying
+协议名要于类名做区分，通常协议名以delegate dataSource结尾，也可以用ing结尾，例如NSCoding, NSCopying
+
+<h3>通知命名</h3>
+基本命名格式：通知相关类名 + do | will + UniquePartOfName + Notification
