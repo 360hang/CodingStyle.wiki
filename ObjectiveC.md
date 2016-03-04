@@ -183,15 +183,7 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
   * 仔细看例子
 <pre><code>- (void)doSomething:(NSString *)string {
     
-}</code><code>if (error) { 
-            if (failure) {
-                failure(task, error);
-            }
-        } else {
-            if (success) {
-                success(task, responseObject);
-            }
-        }</code></pre>
+}</code></pre>
 
 <h3>空格</h3>
 
