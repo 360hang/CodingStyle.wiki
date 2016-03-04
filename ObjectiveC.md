@@ -181,7 +181,8 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
   * 方法的左侧花括号尽量和方法名保持在同一行
   * if语句花括号要和if保持在同一行
   * 仔细看例子
-<pre><code>- (void)doSomething:(NSString *)string {}</code></pre>
+<pre><code>- (void)doSomething:(NSString *)string {
+}</code></pre>
 
 <h3>空格</h3>
 
