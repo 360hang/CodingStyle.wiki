@@ -162,7 +162,7 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
   * 代码分块使用关键字#pragma mark
   *以AFNetworking为例
 <pre><code>#pragma mark - NSObject
-- (NSString *)description {
+</code><code>- (NSString *)description {
     return [NSString stringWithFormat:@"<%@: %p, baseURL: %@, session: %@, operationQueue: %@>", NSStringFromClass([self class]), self, [self.baseURL absoluteString], self.session, self.operationQueue];
 }</code></pre>
 
