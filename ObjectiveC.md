@@ -209,7 +209,10 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
 
   * if语句中空格
 <pre><code>if (a > b) {
-}
+}  //Good
+</code></pre>
+<pre><code>if(a>b) {
+}  //AVOID
 </code></pre>
 
 ##其他
