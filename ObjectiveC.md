@@ -200,12 +200,17 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
 </code></pre>
   * 方法定义时的空格
 <pre><code>- (void)encodeWithCoder:(NSCoder *)coder;</code>
-<code>+ (BOOL)supportsSecureCoding;  //注意-与+号之后的空格
+<code>+ (BOOL)supportsSecureCoding;  //注意-与+之后的空格
 </code></pre>
 
 <pre><code>-(void)encodeWithCoder:(NSCoder *)coder;  //糟糕</code>
 <code>+(BOOL)supportsSecureCoding;  //糟糕</code>
 </pre>
+
+  * if语句中空格
+<pre><code>if (a > b) {
+  
+}</code></pre>
 
 ##其他
 
