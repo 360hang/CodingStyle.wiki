@@ -13,7 +13,6 @@
     *   [常量命名](#常量命名)
 *   [内容区块化](#内容区块化)
     *   [区块化](#区块化)
-*   [代码格式化](#代码格式化)
     *   [花括号](#花括号)
     *   [空格](#空格)
 *   [其它](#其他)
@@ -160,7 +159,6 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
 ##内容区块化
 
 <h3>区块化</h3>
-##代码格式化
 
 <h3>花括号</h3>
 
