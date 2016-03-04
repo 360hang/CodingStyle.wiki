@@ -182,7 +182,15 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
   * if语句花括号要和if保持在同一行
   * 仔细看例子
 <pre><code>- (void)doSomething:(NSString *)string {
-}</code></pre>
+}</code><code>if (error) {
+            if (failure) {
+                failure(task, error);
+            }
+        } else {
+            if (success) {
+                success(task, responseObject);
+            }
+        }</code></pre>
 
 <h3>空格</h3>
 
