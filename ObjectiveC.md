@@ -182,10 +182,18 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
   * if语句花括号在右侧圆括号后一个空格
   * 上例子
 <pre><code>- (void)doSomething:(NSString *)string {
-    if() {
-
-    }
+    //注意-号后面的空格，string后面的空格
 }</code></pre>
+
+<pre><code>if (error) {
+            if (failure) {
+                failure(task, error);
+            }
+        } else {
+            if (success) {
+                success(task, responseObject);
+            }
+        }</code></pre>
 
 <h3>空格</h3>
 
