@@ -183,7 +183,9 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
   * 上例子
 <pre><code>- (void)doSomething:(NSString *)string {
     //注意-号后面的空格，string后面的空格
-}</code><code>if (error) {
+}</code>
+
+<code>if (error) {
             if (failure) {
                 failure(task, error);
             }
