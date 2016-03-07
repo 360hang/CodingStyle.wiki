@@ -177,6 +177,14 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
 <pre><code>[operation setCompletionBlock:^{
     [self.delegate newDataAvailable];
 }];</code></pre>
+<pre><code>[[SessionService sharedService]
+loadWindowWithCompletionBlock:^(SessionWindow *window) {
+    if (window) {
+      [self windowDidLoad:window];
+    } else {
+      [self errorLoadingWindow];
+    }
+}];</code></pre>
 <h3>区块化</h3>
 <ul>
   <li>代码分块使用关键字#pragma mark</li>
