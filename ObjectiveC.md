@@ -131,8 +131,10 @@ NSString * const AFURLSessionDidInvalidateNotification = @"com.alamofire.network
 NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.alamofire.networking.session.download.file-manager-error";</code></pre>
 
 <h3>临时变量</h3>
-  * 临时变量可以很短，但不能是缩写
-  * 临时变量可是加前缀，但不能以数据类型做前缀
+<ul>
+  <li>临时变量可以很短，但不能是缩写</li>
+  <li>临时变量可是加前缀，但不能以数据类型做前缀</li>
+</ul>
 <pre><code>UIButton *btn  //糟糕</code>
 <code>NSArray *arr1  //糟糕</code></pre>
 <pre><code>float wImage  hImage  //OK</code></pre>
