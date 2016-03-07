@@ -86,8 +86,12 @@ ShopDetailView
 </code></pre>
 
 <h3>方法名</h3>
-  + 以get set开头方法名有特殊含义，不要随便定义  
-  + 以小写字母开头，然后混合使用大小写字母，参数名以小写字母开头   
+<ol>
+  <li>以get set开头方法名有特殊含义，不要随便定义  </li>
+  <li>以小写字母开头，然后混合使用大小写字母，参数名以小写字母开头</li>
+</ol>
+  
+     
   标准模板：
 <pre><code>- (void)taskDidResume:(NSNotification *)notification;<code></pre>
 
