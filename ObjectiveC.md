@@ -13,7 +13,7 @@
     *   [常量命名](#常量命名)
 *   [内容](#内容)
     *   [Blocks](#blocks)
-    *   [区块化](#区块化)
+    *   [标签化](#标签化)
     *   [花括号](#花括号)
     *   [空格](#空格)
 *   [其它](#其他)
@@ -185,7 +185,7 @@ loadWindowWithCompletionBlock:^(SessionWindow *window) {
       [self errorLoadingWindow];
     }
 }];</code></pre>
-<h3>区块化</h3>
+<h3>标签化</h3>
 <ul>
   <li>代码分块使用关键字#pragma mark</li>
   <li>以AFNetworking为例,可以查看AFHTTPSessionManager.m文件</li>
