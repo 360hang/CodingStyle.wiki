@@ -153,9 +153,11 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
 </table>
 
 <h3>常量命名</h3>
-  * 对于常量的命名最好在前面加上字母k作为标记
-  * 定义作为NSDictionary或者Notification等的Key值字符串时加上const关键字, 以防止被修改
-  * 若常量作用域超出编译单元(实现文件), 需要在类外可见时, 使用extern关键字, 并加上该类名作为前缀. 
+<ul>
+  <li>对于常量的命名最好在前面加上字母k作为标记</li>
+  <li>定义作为NSDictionary或者Notification等的Key值字符串时加上const关键字, 以防止被修改</li>
+  <li>若常量作用域超出编译单元(实现文件), 需要在类外可见时, 使用extern关键字, 并加上该类名作为前缀. </li>
+</ul>
 <pre><code>static NSTimeInterval kAnimationDuration = 0.3;</code>
 <code>NSString *const UIApplicationDidEnterBackgroundNotification</code>
 <code>extern NSString *const PGThumbnailSize</code></pre>
@@ -163,8 +165,10 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
 ##内容区块化
 
 <h3>区块化</h3>
-  * 代码分块使用关键字#pragma mark
-  * 以AFNetworking为例,可以查看AFHTTPSessionManager.m文件
+<ul>
+  <li>代码分块使用关键字#pragma mark</li>
+  <li>以AFNetworking为例,可以查看AFHTTPSessionManager.m文件</li>
+</ul>
 <pre><code>#pragma mark - NSObject
 </code><code>- (NSString *)description {
     return [NSString stringWithFormat:@"<%@: %p, baseURL: %@, session: %@, operationQueue: %@>", NSStringFromClass([self class]), self, [self.baseURL absoluteString], self.session, self.operationQueue];
@@ -182,9 +186,11 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
 }</code></pre>
 
 <h3>花括号</h3>
-  * 方法的左侧花括号尽量和方法名保持在同一行
-  * if语句花括号要和if保持在同一行
-  * 仔细看例子
+<ul>
+  <li>方法的左侧花括号尽量和方法名保持在同一行</li>
+  <li>if语句花括号要和if保持在同一行</li>
+  <li>仔细看例子</li>
+</ul>
 <pre><code>- (void)doSomething:(NSString *)string {
 }</code><code>
         if (error) {
