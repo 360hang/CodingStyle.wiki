@@ -11,7 +11,7 @@
     *   [通知命名](#通知命名)
     *   [临时变量](#临时变量)
     *   [常量命名](#常量命名)
-*   [内容区块化](#内容区块化)
+*   [内容](#内容)
     *   [区块化](#区块化)
     *   [花括号](#花括号)
     *   [空格](#空格)
@@ -162,7 +162,7 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
 <code>NSString *const UIApplicationDidEnterBackgroundNotification</code>
 <code>extern NSString *const PGThumbnailSize</code></pre>
 
-<h2>内容区块化</h2>
+<h2>内容</h2>
 
 <h3>区块化</h3>
 <ul>
