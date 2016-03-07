@@ -12,7 +12,7 @@
     *   [临时变量](#临时变量)
     *   [常量命名](#常量命名)
 *   [内容](#内容)
-    *   [Blocks](#Blocks)
+    *   [Blocks](#blocks)
     *   [区块化](#区块化)
     *   [花括号](#花括号)
     *   [空格](#空格)
@@ -165,7 +165,7 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
 
 <h2>内容</h2>
 
-<h3 id="Blocks">Blocks</h3>
+<h3 id="blocks">Blocks</h3>
 <ul>
   <li>较短的 block 可以写在一行内</li>
   <li>如果分行显示的话， block 的右括号 } 应该和调用 block 那行代码的第一个非空字符对齐</li>
