@@ -12,6 +12,7 @@
     *   [临时变量](#临时变量)
     *   [常量命名](#常量命名)
 *   [内容](#内容)
+    *   [Blocks](#Blocks)
     *   [区块化](#区块化)
     *   [花括号](#花括号)
     *   [空格](#空格)
@@ -164,6 +165,18 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
 
 <h2>内容</h2>
 
+<h3>Blocks</h3>
+<ul>
+  <li>较短的 block 可以写在一行内</li>
+  <li>如果分行显示的话， block 的右括号 } 应该和调用 block 那行代码的第一个非空字符对齐</li>
+  <li>block 内的代码采用 4 个空格 的缩进</li>
+  <li>^ 和 ( 之间， ^ 和 { 之间都没有空格，参数列表的右括号 ) 和 { 之间有一个空格</li>
+</ul>
+
+<pre><code>[operation setCompletionBlock:^{ [self onOperationDone]; }];</code></pre>
+<pre><code>[operation setCompletionBlock:^{
+    [self.delegate newDataAvailable];
+}];</code></pre>
 <h3>区块化</h3>
 <ul>
   <li>代码分块使用关键字#pragma mark</li>
