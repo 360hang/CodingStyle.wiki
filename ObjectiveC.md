@@ -162,8 +162,7 @@ NSString * const AFURLSessionDownloadTaskDidFailToMoveFileNotification = @"com.a
 <code>NSString *const UIApplicationDidEnterBackgroundNotification</code>
 <code>extern NSString *const PGThumbnailSize</code></pre>
 
-##
-##内容区块化
+<h2>内容区块化</h2>
 
 <h3>区块化</h3>
 <ul>
