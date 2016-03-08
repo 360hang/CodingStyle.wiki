@@ -19,6 +19,8 @@
 *   [架构](#架构)
     *   [MVC](#mvc)
     *   [MVVM](#mvvm)
+*   [其他](#其他)
+    *   [CocoaPods](#pods)
 *   [参考](#参考)
 
 * * *
@@ -252,6 +254,10 @@ loadWindowWithCompletionBlock:^(SessionWindow *window) {
 <h3 id = "mvvm">MVVM</h3>
 
 <ur><li>[MVVM架构](http://www.teehanlax.com/blog/model-view-viewmodel-for-ios/)</li></ur>
+
+##其他
+<h3 id = "pods">CocoaPods</h3>
+<ur><li>[CocoaPods工具](http://code4app.com/article/cocoapods-install-usage)</li></ur>
 
 ##参考
   * [Apple's Cocoa Coding Guidelines](https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.html)
