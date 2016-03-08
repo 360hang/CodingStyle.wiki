@@ -248,7 +248,8 @@ loadWindowWithCompletionBlock:^(SessionWindow *window) {
 ##其他
 
 <h3 id = "mvvm">MVVM</h3>
-[MVVM架构](http://www.teehanlax.com/blog/model-view-viewmodel-for-ios/)
+
+<ur><li>[MVVM架构](http://www.teehanlax.com/blog/model-view-viewmodel-for-ios/)</li></ur>
 
 ##参考
   * [Apple's Cocoa Coding Guidelines](https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.html)
