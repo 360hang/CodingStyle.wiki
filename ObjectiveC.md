@@ -20,7 +20,7 @@
     *   [MVC](#mvc)
     *   [MVVM](#mvvm)
 *   [其他](#其他)
-    *   [CocoaPods](#pods)
+    *   [CocoaPods](#cocoapods)
 *   [参考](#参考)
 
 * * *
