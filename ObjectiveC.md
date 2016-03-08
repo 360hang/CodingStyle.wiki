@@ -256,7 +256,7 @@ loadWindowWithCompletionBlock:^(SessionWindow *window) {
 <ur><li>[MVVM架构](http://www.teehanlax.com/blog/model-view-viewmodel-for-ios/)</li></ur>
 
 ##其他
-<h3 id = "pods">CocoaPods</h3>
+<h3 id = "cocoapods">CocoaPods</h3>
 <ur><li>[CocoaPods工具](http://code4app.com/article/cocoapods-install-usage)</li></ur>
 
 ##参考
