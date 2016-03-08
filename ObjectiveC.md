@@ -17,7 +17,7 @@
     *   [花括号](#花括号)
     *   [空格](#空格)
 *   [其它](#其他)
-    *   [反斜杠](#backslash)
+    *   [MVVM](#mvvm)
     *   [自动链接](#autolink)
 *   [参考](#参考)
 
@@ -247,6 +247,9 @@ loadWindowWithCompletionBlock:^(SessionWindow *window) {
 </code></pre>
 
 ##其他
+
+<h3 id = "mvvm">MVVM</h3>
+[MVVM架构](http://www.teehanlax.com/blog/model-view-viewmodel-for-ios/)
 
 ##参考
   * [Apple's Cocoa Coding Guidelines](https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.html)
