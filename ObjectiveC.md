@@ -16,7 +16,7 @@
     *   [标签化](#标签化)
     *   [花括号](#花括号)
     *   [空格](#空格)
-*   [其它](#其他)
+*   [架构](#架构)
     *   [MVVM](#mvvm)
 *   [参考](#参考)
 
@@ -245,7 +245,7 @@ loadWindowWithCompletionBlock:^(SessionWindow *window) {
 }  //AVOID
 </code></pre>
 
-##其他
+##架构
 
 <h3 id = "mvvm">MVVM</h3>
 
