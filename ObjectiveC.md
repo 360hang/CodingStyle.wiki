@@ -17,6 +17,7 @@
     *   [花括号](#花括号)
     *   [空格](#空格)
 *   [架构](#架构)
+    *   [MVC](#mvc)
     *   [MVVM](#mvvm)
 *   [参考](#参考)
 
@@ -246,7 +247,8 @@ loadWindowWithCompletionBlock:^(SessionWindow *window) {
 </code></pre>
 
 ##架构
-
+<h3 id = "mvc">MVC</h3>
+<ur><li>[MVC架构](https://zh.wikipedia.org/wiki/MVC)</li></ur>
 <h3 id = "mvvm">MVVM</h3>
 
 <ur><li>[MVVM架构](http://www.teehanlax.com/blog/model-view-viewmodel-for-ios/)</li></ur>
